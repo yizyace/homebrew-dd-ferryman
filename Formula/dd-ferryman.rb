@@ -1,11 +1,11 @@
 class DdFerryman < Formula
   desc "Local DNS + HTTPS for .test domains on macOS"
   homepage "https://github.com/yizyace/dd_ferryman"
-  version "0.1.1"
+  version "0.2.0"
   license "Apache-2.0"
 
   url "https://github.com/yizyace/dd_ferryman/releases/download/v#{version}/dd-ferryman-#{version}-universal-apple-darwin.tar.gz"
-  sha256 "e7aa9543cd8a39834f4037651a12e02db61ca4c15465aa45266aa7d9f7b17c6b"
+  sha256 "0aff64459e1932fd5a2127d9dc484288bee4442b930eae957c23cbdc7af729af"
 
   depends_on :macos
 
