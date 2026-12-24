@@ -5,9 +5,10 @@ Homebrew tap for [dd-ferryman](https://github.com/yizyace/dd_ferryman) — local
 ## Install
 
 ```bash
-brew tap yizyace/dd-ferryman
-brew install dd-ferryman
+brew install yizyace/dd-ferryman/dd-ferryman
 ```
+
+Use the full name. It tells Homebrew that you trust this formula, which it has required for formulae from other taps since version 6.
 
 ## Usage
 
