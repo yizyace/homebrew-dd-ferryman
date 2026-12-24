@@ -12,9 +12,9 @@ brew install dd-ferryman
 ## Usage
 
 ```bash
-# Start manually
-sudo dd-ferryman start
-
-# Or install as a service (starts at boot)
+# Once per Mac, and when coming from 0.1: set everything up
 sudo dd-ferryman install
+
+# After any other upgrade: switch to the new version, without sudo
+dd-ferryman install
 ```

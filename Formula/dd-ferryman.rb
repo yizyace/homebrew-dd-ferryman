@@ -15,10 +15,11 @@ class DdFerryman < Formula
 
   def caveats
     <<~EOS
-      dd-ferryman requires sudo for port 443, keychain, and resolver setup.
+      The first time, and when coming from 0.1, set everything up once:
+        sudo dd-ferryman install
 
-      Start manually:   sudo dd-ferryman start
-      Install service:  sudo dd-ferryman install
+      After any other upgrade, switch to the new version without sudo:
+        dd-ferryman install
     EOS
   end
 
